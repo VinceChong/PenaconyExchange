@@ -1,0 +1,265 @@
+:root{
+  --scrollThumb: #66c0f4;   /* thumb color */
+  --scrollTrack: #0e2f4a;   /* track color */
+}
+
+.library-shell{
+  display:flex; 
+  gap:24px; 
+  align-items:flex-start; 
+  max-width:1400px; 
+  margin:0 auto;
+}
+
+.sidebar{
+  width: 280px;
+  max-height: 900px;
+  background:#11293d; 
+  border-radius:12px; 
+  padding:18px;
+  box-shadow: 0 10px 20px rgba(0,0,0,.25) inset, 0 8px 16px rgba(0,0,0,.18);
+  overflow: visible;
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollThumb) var(--scrollTrack);
+}
+
+.sidebar h2{ 
+    margin:0 0 14px; 
+    font-size:22px; 
+}
+
+.sidebar .allGames h5{ 
+    margin:12px 0; 
+    color:#bcd1e6; 
+    font-weight:600; 
+}
+
+.sidebar_item{
+  display:flex; 
+  gap:10px; 
+  align-items:center;
+  padding:8px 10px; 
+  color:#e9f2fb; 
+  text-decoration:none; 
+  border-radius:10px;
+  transition: background .2s ease, transform .2s ease;
+}
+
+.sidebar_item:hover{ 
+    background:#173854; 
+    transform:translateY(-1px); 
+}
+
+.sidebar_item img.games_image{ 
+    width:40px; 
+    height:40px; 
+    object-fit:cover; 
+    border-radius:8px; 
+}
+
+.sidebar_details h3{ 
+    margin:0; 
+    font-weight:600; 
+    font-size:14px; 
+}
+
+.main{
+  flex:1; 
+  min-width:0;
+}
+
+.section{ 
+    margin-bottom:34px; 
+}
+
+.section h2{ 
+    margin:0 0 12px; 
+    font-size:26px; 
+}
+
+.strip{
+  position:relative; 
+  background:#123a59; 
+  border-radius:14px; 
+  padding:18px 44px; 
+  box-shadow: 0 8px 18px rgba(0,0,0,.25);
+}
+
+.strip-inner{
+  display:flex; 
+  gap:18px; 
+  overflow-x:auto; 
+  scroll-behavior:smooth; 
+  padding-bottom:8px;
+  scrollbar-width:none; 
+}
+
+.strip-inner::-webkit-scrollbar{ 
+    display:none; 
+}
+
+.strip::before,.strip::after{
+  content:""; 
+  position:absolute; 
+  top:0; 
+  bottom:0; 
+  width:44px; 
+  pointer-events:none;
+}
+
+.strip::before{ 
+    left:0; 
+    background:linear-gradient(90deg, #123a59 45%, transparent); 
+    border-radius:14px 0 0 14px; 
+}
+
+.strip::after{ 
+    right:0; 
+    background:linear-gradient(270deg, #123a59 45%, transparent); 
+    border-radius:0 14px 14px 0; 
+}
+
+/* Card */
+.gameCard{
+  flex:0 0 220px; /* width, no wrap */
+  border-radius:14px; 
+  overflow:hidden; 
+  background:#0f2f49;
+  box-shadow: 0 6px 14px rgba(0,0,0,.25);
+  transition: transform .18s ease, box-shadow .18s ease;
+  text-decoration: none;
+}
+
+.gameCard:hover{ 
+    transform: translateY(-4px); 
+    box-shadow: 0 10px 20px rgba(0,0,0,.35); 
+}
+
+.gameCard img{ 
+    display:block; 
+    width:100%; 
+    height:300px; 
+    object-fit:cover; 
+}
+
+.gameCard .caption{
+  padding:10px 12px; 
+  font-weight:700; 
+  color:#e9f2fb; 
+  white-space:nowrap; 
+  overflow:hidden; 
+  text-overflow:ellipsis;
+}
+
+/* Nav buttons */
+.navBtn{
+  position:absolute; 
+  top:50%; 
+  transform:translateY(-50%);
+  width:38px; 
+  height:38px; 
+  border-radius:50%; 
+  border:none; 
+  cursor:pointer;
+  background:#0f2f49; 
+  color:#e9f2fb; 
+  display:grid; 
+  place-items:center;
+  box-shadow:0 6px 12px rgba(0,0,0,.35);
+  opacity:.9;
+}
+
+.navBtn:hover{ 
+    opacity:1; 
+}
+
+.navBtn.left{ 
+    left:6px; 
+}
+
+.navBtn.right{ 
+    right:6px; 
+}
+
+.empty h2 { 
+    color: #c7d5e0; 
+}
+
+.empty p  { 
+    color: #8f98a0; 
+    margin: 8px 0 20px; 
+}
+
+/* ====== Responsive ====== */
+@media (max-width: 1200px){
+  .gameCard{ flex-basis: 210px; }
+}
+@media (max-width: 992px){
+  .library-shell{ gap:18px; }
+  .sidebar{ display:none; } /* collapse sidebar on tablets—optional */
+  .strip{ padding:16px 42px; }
+  .gameCard{ flex-basis: 200px; }
+}
+@media (max-width: 640px){
+  .pageContent{ padding-top: 96px; }
+  .strip{ padding:14px 38px; }
+  .gameCard{ flex-basis: 180px; }
+}
+
+.sidebar_header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+/* Filter Bar Styles */
+.filter-bar {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 18px;
+    position: relative;
+}
+
+.category-dropdown.is-open{ display:block; }
+
+.dropdown-item {
+    padding: 8px 16px;
+    cursor: pointer;
+    color: #c7d5e0;
+}
+.dropdown-item:hover {
+    background: #1b2838;
+    color: #66c0f4;
+}
+
+.filter-btn--icon{
+  background: transparent;
+  padding: 6px;
+  width: 38px;
+  height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.filter-btn--icon img{
+  width: 20px; height: 20px; display: block;
+}
+
+/* dropdown below the icon */
+.category-dropdown{
+  display: none;
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 10000;
+  background: #2a475e;
+  border: 1px solid #66c0f4;
+  border-radius: 6px;
+  min-width: 200px;
+  padding: 8px 0;
+  box-shadow: 0 8px 24px rgba(0,0,0,.12);
+}
+

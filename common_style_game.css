@@ -1,0 +1,186 @@
+.video-player {
+  width: 100%;
+  aspect-ratio: 16/9;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.video-player video, .video-player img {
+  max-width: 100%;
+  max-height: 100%;
+  display: none;
+}
+
+.video-player video.active, .video-player img.active {
+  display: block;
+}
+
+.media-banners img {
+  width: 120px;
+  height: 70px;
+  object-fit: cover;
+  cursor: pointer;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.media-banners img:hover {
+  border: 2px solid #4cafef;
+  transform: scale(1.05); 
+}
+
+.game-info {
+    max-width: 80%;
+    margin: 40px auto;
+    color: #eee;
+    font-family: Arial, sans-serif;
+}
+
+.about-game h2, .system-reqs h2 {
+    border-bottom: 2px solid #2a475e;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+.about-game h3 {
+    margin-top: 15px;
+    color: #4cafef;
+}
+
+.about-banner {
+    max-width: 100%;
+    margin: 20px 0;
+    border-radius: 6px;
+}
+
+h1.gameTitle {
+    margin: 15px;
+    margin-left: 10%;
+}
+
+.game-main {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    max-width: 80%;
+    margin: 0 auto;               
+}
+
+.game-thumbnail img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    object-fit: cover;
+}
+
+.left-side {
+    flex: 2;
+    max-width: 70%;
+}
+
+.main-nav {
+    display: flex;
+    justify-content: center;
+}
+
+.main-nav .subheader {
+    position: relative;  
+}
+
+.video-player {
+    background: black;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.video-player iframe, 
+.video-player video {
+    width: 100%;
+    height: 400px;
+}
+
+.preview-thumbs {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.preview-thumbs img {
+    width: 120px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 4px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    overflow-x: auto; 
+}
+
+.preview-thumbs img:hover {
+    border: 2px solid #66c0f4;
+}
+
+.right-side {
+    flex: 1;
+    flex-direction: column;
+    background-color: #2a475e;
+    border-radius: 6px;
+    padding: 15px;
+    max-width: 30%;
+}
+
+.right-side h1 {
+    margin-top: 0;
+    color: white;
+}
+
+.price {
+    color: #66c0f4;
+    font-size: 1.4em;
+    margin: 10px 0;
+}
+
+.categories {
+    margin-top: 10px;
+}
+
+.categories span {
+    background-color: #1b2838;
+    padding: 4px 8px;
+    border-radius: 4px;
+    margin: 2px;
+    display: inline-block;
+    font-size: clamp(12px, 1vw, 14px);
+}
+
+.game-description {
+    margin-top: 20px;
+}
+
+.game-description {
+    font-size: clamp(10px, 1.2vw, 14px);
+    line-height: 1.6;
+    color: #eee;
+}
+
+.game-description .attribute {
+    font-weight: 600;
+    color: #7ccbff;
+}
+
+.publisher {
+  color: #4cafef;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: space-evenly;
+    align-content: center;
+    gap: 6px; 
+    margin-top: 20px;
+}

@@ -1,0 +1,23 @@
+div.textContainer{
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid #fff;
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+    width: 60%;
+    background-color: #fff;
+    color: #0f4c81;
+    border-radius: 10px;
+}
+
+div.textContainer h2, p, ul li, ol li{
+    text-align: justify;
+    margin: 20px;
+}
+
+div.textContainer ul, ol {
+    padding: 10px 0;
+}

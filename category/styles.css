@@ -1,0 +1,170 @@
+:root {
+    --darkBlueClr: #0f141a;
+    --accentClr: #1e90ff;
+    --highlightClr: #4cafef;
+    --cardBg: rgba(20, 30, 50, 0.85);
+    --cardHoverBg: rgba(30, 50, 80, 0.95);
+}
+
+/* ---------------- Base Styles ---------------- */
+body.category {
+    background: 
+        linear-gradient(rgba(9, 12, 17, 0.9), rgba(3, 12, 22, 0.8)),
+        url('/PenaconyExchange/assets/images/bg.jpg');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    background-blend-mode: multiply;
+    font-family: Arial, sans-serif;
+    color: #c6d4df;
+    margin: 0;
+    padding: 0;
+}
+
+.category-details h1 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    color: #66c0f4;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+    word-wrap: break-word;
+}
+
+/* Container */
+.category-games {
+    margin: 0 auto;
+    max-width: 1100px;
+    padding: 10px;
+    text-align: center;
+}
+
+/* ---------------- Game Card Styles ---------------- */
+.game-card-link {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.game-card {
+    display: flex;
+    align-items: center;
+    width: 98%;
+    min-height: 90px;
+    gap: 16px;
+    margin-bottom: 8px;
+    padding: 8px 12px;
+    background: var(--cardBg);
+    border-radius: 4px;
+    text-align: left;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+    transition: background 0.2s ease-in-out, transform 0.2s ease;
+}
+
+.game-card:hover {
+    background: var(--cardHoverBg);
+    transform: scale(1.01);
+}
+
+/* Left Image Thumbnail */
+.game-left {
+    width: 120px;
+    height: 60px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.game-left img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 2px;
+}
+
+/* Right Details */
+.game-right {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+    background: none;
+}
+
+h2.game-title {
+    font-size: 1rem;
+    color: #c6d4df;
+    margin: 0;
+    transition: color 0.2s ease-in-out;
+}
+
+.game-card:hover .game-title {
+    color: var(--highlightClr);
+}
+
+.game-right p {
+    font-size: 0.85rem;
+    color: #9da5b3;
+    margin: 0 10px;
+}
+
+/* Thumbnails under title */
+.game-thumbnails {
+    display: flex;
+    gap: 6px;
+}
+
+.game-thumbnails img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 3px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: transform 0.2s ease, border 0.2s ease;
+}
+
+.game-thumbnails img:hover {
+    transform: scale(1.1);
+    border: 2px solid var(--accentClr);
+}
+
+/* Description */
+.game-description {
+    font-size: 0.85rem;
+    line-height: 1.4;
+    color: #d0d0d0;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+    display: -webkit-box;
+    -webkit-line-clamp: 2; /* show 2 lines */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+
+.game-right {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+    text-align: right;
+    height: 100%;
+}
+
+.game-right .release-date {
+    font-size: 0.8rem;
+    color: #9da5b3;
+}
+
+.price-badge {
+    font-family: "Motiva Sans", Sans-serif;
+    font-weight: 700;
+    color: #BEEE11;
+    background: #4c6b22;
+    padding: 2px 6px;
+    border: 1px solid #0b1220;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+    font-size: 0.9rem;
+    border-radius: 2px;
+    white-space: nowrap;
+}

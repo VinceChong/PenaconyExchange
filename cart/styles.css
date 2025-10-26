@@ -1,0 +1,132 @@
+/* Wishlist-like header styling */
+.cart-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #2a475e;
+}
+
+.select-all-container {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    padding: 6px 10px;
+    border-radius: 3px;
+}
+
+.select-all-container label {
+    color: #ffffff;
+    font-size: 14px;
+    user-select: none;
+    margin: 0;
+}
+
+#selectAll {
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    accent-color: #66c0f4;
+}
+
+/* Cart items with wishlist-like styling */
+.cart-item {
+    background: #1b2838;
+    border-radius: 5px;
+    padding: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.game-checkbox {
+    margin-right: 15px;
+    width: 20px;
+    height: 20px;
+}
+
+.cart-item-image {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+.cart-item-details {
+    flex: 1;
+}
+
+.cart-item-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.cart-item-price {
+    font-size: 18px;
+    font-weight: 700;
+    color: #66c0f4;
+    margin-bottom: 15px;
+}
+
+.cart-item-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.added-date {
+    color: #8f98a0;
+    font-size: 12px;
+}
+
+.remove-btn {
+    background-color: #ff4c4c;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.remove-btn:hover {
+    background-color: #ff3333;
+}
+
+/* Empty state */
+.empty {
+    text-align: center;
+    padding: 60px 20px;
+    color: #8f98a0;
+}
+
+.empty h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #c7d5e0;
+}
+
+/* Estimated total section */
+.estimated-total {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #2a475e;
+    border-radius: 5px;
+    text-align: right;
+}
+
+.estimated-total h3{
+    text-align: left;
+}
+.total-amount {
+    font-size: 20px;
+    font-weight: bold;
+    color: #66c0f4;
+}

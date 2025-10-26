@@ -1,0 +1,85 @@
+.action-buttons .btn {
+    background: #3a8edb;
+    border: none;
+    padding: 6px 10px;
+    font-weight: 700;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+    cursor: pointer;
+    color: #fff;
+    border-radius: 0; 
+}
+
+.comment {
+    background: #1b2330;
+    padding: 16px;
+    border-radius: 8px;
+    margin: 20px;
+}
+
+.comment h3 {
+    margin: 0 0 10px;
+    color: #e6eef8;
+}
+
+.star-rating {
+    display: flex;
+    flex-direction: row-reverse;
+    width: max-content;
+}
+
+.star-rating input {
+    display: none; 
+}
+
+.star-rating label {
+    color: #555e6d; 
+}
+.star-rating label:hover,
+.star-rating label:hover ~ label {
+    color: #ffcc33; 
+}
+
+.star-rating input:checked ~ label {
+    color: #ffcc33; 
+}
+
+textarea[name="commentDesc"] {
+    width: 95%;
+    margin-top: 12px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #2b3546;
+    background: #0f1622;
+    color: #e6eef8;
+}
+
+.comment-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.comment button[type="submit"] {
+    background: #7fb3ff;
+    border: none;
+    color: #0b1220;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.publisher {
+  color: #1e90ff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.publisher:hover {
+  text-decoration: underline;
+  color: #0f75d3;
+}
+
+.game-main-link {
+    text-decoration: none;
+    color: inherit;
+}
